@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" fill="none">
+  <defs>
+    <pattern id="s7-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="s7-road" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1E22" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0B0B0B" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="s7-horizon-glow" cx="50%" cy="46%" r="35%">
+      <stop offset="0%" stop-color="#F5F5F5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="#090909"/>
+  <rect width="640" height="420" fill="url(#s7-grid)"/>
+  <rect width="640" height="420" fill="url(#s7-horizon-glow)"/>
+
+  <!-- Vanishing point at (320, 196) -->
+  <!-- Perspective Alley Floor -->
+  <polygon points="320,196 40,420 600,420" fill="url(#s7-road)"/>
+
+  <!-- One-point perspective guide rays -->
+  <g stroke="#262626" stroke-width="1">
+    <line x1="320" y1="196" x2="0" y2="24"/>
+    <line x1="320" y1="196" x2="640" y2="24"/>
+    <line x1="320" y1="196" x2="0" y2="140"/>
+    <line x1="320" y1="196" x2="640" y2="140"/>
+    <line x1="320" y1="196" x2="40" y2="420"/>
+    <line x1="320" y1="196" x2="600" y2="420"/>
+    <line x1="320" y1="196" x2="210" y2="420"/>
+    <line x1="320" y1="196" x2="430" y2="420"/>
+  </g>
+
+  <!-- Road center dashed perspective line -->
+  <g stroke="#52525B" stroke-width="2" stroke-linecap="round">
+    <line x1="320" y1="226" x2="320" y2="244"/>
+    <line x1="320" y1="264" x2="320" y2="294"/>
+    <line x1="320" y1="320" x2="320" y2="364"/>
+    <line x1="320" y1="392" x2="320" y2="418"/>
+  </g>
+
+  <!-- Left Street-Alley Building Facades (Near -> Far) -->
+  <g stroke="#3F3F46" stroke-width="1.2">
+    <polygon points="32,20 148,88 148,334 32,420" fill="#121212"/>
+    <polygon points="148,88 228,136 228,270 148,334" fill="#101010"/>
+    <polygon points="228,136 276,166 276,232 228,270" fill="#0D0D0D"/>
+  </g>
+
+  <!-- Right Street-Alley Building Facades (Near -> Far) -->
+  <g stroke="#3F3F46" stroke-width="1.2">
+    <polygon points="608,20 492,88 492,334 608,420" fill="#121212"/>
+    <polygon points="492,88 412,136 412,270 492,334" fill="#101010"/>
+    <polygon points="412,136 364,166 364,232 412,270" fill="#0D0D0D"/>
+  </g>
+
+  <!-- Architectural Window Grids on Left & Right Blocks -->
+  <g stroke="#2E2E32" stroke-width="1" fill="#18181B">
+    <polygon points="56,102 122,136 122,190 56,174"/>
+    <polygon points="56,204 122,222 122,276 56,278"/>
+    <polygon points="164,132 210,158 210,198 164,184"/>
+
+    <polygon points="584,102 518,136 518,190 584,174"/>
+    <polygon points="584,204 518,222 518,276 584,278"/>
+    <polygon points="476,132 430,158 430,198 476,184"/>
+  </g>
+
+  <!-- Monochrome Architectural Signage Blocks -->
+  <!-- Left vertical blade sign -->
+  <g>
+    <line x1="148" y1="128" x2="174" y2="128" stroke="#52525B" stroke-width="1.5"/>
+    <line x1="148" y1="204" x2="174" y2="204" stroke="#52525B" stroke-width="1.5"/>
+    <rect x="166" y="116" width="26" height="104" rx="2" fill="#18181B" stroke="#F5F5F5" stroke-opacity="0.75" stroke-width="1.2"/>
+    <rect x="174" y="130" width="10" height="24" rx="1" fill="#F5F5F5"/>
+    <rect x="174" y="162" width="10" height="18" rx="1" fill="#52525B"/>
+    <rect x="174" y="188" width="10" height="18" rx="1" fill="#22C55E" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Right cantilevered horizontal sign block -->
+  <g>
+    <line x1="492" y1="148" x2="462" y2="148" stroke="#52525B" stroke-width="1.5"/>
+    <rect x="410" y="134" width="66" height="28" rx="2" fill="#18181B" stroke="#A3A3A3" stroke-width="1.2"/>
+    <text x="443" y="152" text-anchor="middle" fill="#F5F5F5" font-family="monospace" font-size="11" letter-spacing="1.5">SEC-07</text>
+  </g>
+
+  <!-- Overhead Street Conduit / Utility Cables -->
+  <path d="M148 96 Q320 132 492 96" stroke="#3F3F46" stroke-width="1.1"/>
+  <path d="M228 144 Q320 166 412 144" stroke="#2E2E32" stroke-width="1"/>
+
+  <!-- Far Horizon Gate Frame -->
+  <rect x="276" y="166" width="88" height="66" fill="#0B0B0B" stroke="#52525B" stroke-width="1.2"/>
+  <rect x="292" y="182" width="56" height="50" fill="#121212" stroke="#2E2E32"/>
+  <circle cx="320" cy="196" r="2.5" fill="#22C55E"/>
+
+  <!-- Telemetry Corner Labels -->
+  <text x="36" y="34" fill="#737373" font-family="monospace" font-size="10" letter-spacing="1.5">WORLD // 1-PT PERSPECTIVE BLOCKOUT</text>
+  <text x="604" y="34" text-anchor="end" fill="#52525B" font-family="monospace" font-size="10">04 / SECTOR 7</text>
+</svg>

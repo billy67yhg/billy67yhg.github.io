@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" fill="none">
+  <defs>
+    <pattern id="ol-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ol-beam-l" x1="0.2" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F5F5F5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F5F5F5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ol-beam-c" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ol-beam-r" x1="0.8" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#D4D4D8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#D4D4D8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="#090909"/>
+  <rect width="640" height="420" fill="url(#ol-grid)"/>
+
+  <!-- Technical header -->
+  <text x="40" y="42" fill="#737373" font-family="monospace" font-size="10" letter-spacing="1.5">STAGE // AUDIO-REACTIVE 3D ENVIRONMENT</text>
+  <text x="600" y="42" text-anchor="end" fill="#52525B" font-family="monospace" font-size="10">02 / LUAU + BLENDER</text>
+
+  <!-- Overhead Lighting Rig Truss -->
+  <g stroke="#2E2E32" stroke-width="1.2">
+    <line x1="120" y1="74" x2="520" y2="74"/>
+    <line x1="130" y1="88" x2="510" y2="88"/>
+    <path d="M130 74 L150 88 L170 74 L190 88 L210 74 L230 88 L250 74 L270 88 L290 74 L310 88 L330 74 L350 88 L370 74 L390 88 L410 74 L430 88 L450 74 L470 88 L490 74 L510 88" stroke="#262626"/>
+  </g>
+
+  <!-- Spotlights & Volumetric Lighting Beams -->
+  <polygon points="184,92 104,292 272,292" fill="url(#ol-beam-l)"/>
+  <polygon points="320,92 218,308 422,308" fill="url(#ol-beam-c)"/>
+  <polygon points="456,92 368,292 536,292" fill="url(#ol-beam-r)"/>
+
+  <g>
+    <rect x="176" y="84" width="16" height="10" rx="2" fill="#1C1C1C" stroke="#52525B"/>
+    <rect x="312" y="84" width="16" height="10" rx="2" fill="#1C1C1C" stroke="#22C55E" stroke-opacity="0.7"/>
+    <rect x="448" y="84" width="16" height="10" rx="2" fill="#1C1C1C" stroke="#52525B"/>
+  </g>
+
+  <!-- Isometric Obsidian Stage Platform -->
+  <!-- Lower tier -->
+  <polygon points="320,214 544,298 320,382 96,298" fill="#121212" stroke="#3F3F46" stroke-width="1.4"/>
+  <polygon points="96,298 320,382 320,398 96,314" fill="#0D0D0D" stroke="#2E2E32" stroke-width="1.2"/>
+  <polygon points="544,298 320,382 320,398 544,314" fill="#161616" stroke="#2E2E32" stroke-width="1.2"/>
+
+  <!-- Inner isometric stage grid lines -->
+  <g stroke="#262626" stroke-width="1">
+    <line x1="208" y1="256" x2="432" y2="340"/>
+    <line x1="432" y1="256" x2="208" y2="340"/>
+    <line x1="152" y1="277" x2="376" y2="361"/>
+    <line x1="488" y1="277" x2="264" y2="361"/>
+  </g>
+
+  <!-- Upper DJ / Console Dais -->
+  <polygon points="320,228 424,267 320,306 216,267" fill="#1A1A1A" stroke="#737373" stroke-width="1.2"/>
+  <polygon points="216,267 320,306 320,322 216,283" fill="#111111" stroke="#3F3F46"/>
+  <polygon points="424,267 320,306 320,322 424,283" fill="#161616" stroke="#3F3F46"/>
+
+  <!-- Console Turntable / Control Deck -->
+  <ellipse cx="290" cy="264" rx="18" ry="8" fill="#0A0A0A" stroke="#A3A3A3" stroke-width="1"/>
+  <ellipse cx="350" cy="264" rx="18" ry="8" fill="#0A0A0A" stroke="#A3A3A3" stroke-width="1"/>
+  <ellipse cx="320" cy="272" rx="6" ry="3" fill="#22C55E"/>
+
+  <!-- Backdrop LED Wall Frame -->
+  <polygon points="184,122 456,122 456,222 184,222" fill="#0E0E0E" stroke="#2E2E32" stroke-width="1.4"/>
+  <polygon points="192,130 448,130 448,214 192,214" fill="#121212" stroke="#262626"/>
+
+  <!-- Audio Waveform Equalizer Bars inside LED Wall -->
+  <g>
+    <rect x="208" y="182" width="8" height="22" rx="2" fill="#3F3F46"/>
+    <rect x="222" y="168" width="8" height="36" rx="2" fill="#52525B"/>
+    <rect x="236" y="156" width="8" height="48" rx="2" fill="#737373"/>
+    <rect x="250" y="174" width="8" height="30" rx="2" fill="#52525B"/>
+    <rect x="264" y="148" width="8" height="56" rx="2" fill="#A3A3A3"/>
+    <rect x="278" y="162" width="8" height="42" rx="2" fill="#737373"/>
+    <rect x="292" y="140" width="8" height="64" rx="2" fill="#D4D4D8"/>
+    <rect x="306" y="152" width="8" height="52" rx="2" fill="#22C55E" fill-opacity="0.85"/>
+    <rect x="320" y="138" width="8" height="66" rx="2" fill="#F5F5F5"/>
+    <rect x="334" y="154" width="8" height="50" rx="2" fill="#22C55E" fill-opacity="0.85"/>
+    <rect x="348" y="144" width="8" height="60" rx="2" fill="#D4D4D8"/>
+    <rect x="362" y="164" width="8" height="40" rx="2" fill="#737373"/>
+    <rect x="376" y="150" width="8" height="54" rx="2" fill="#A3A3A3"/>
+    <rect x="390" y="172" width="8" height="32" rx="2" fill="#52525B"/>
+    <rect x="404" y="158" width="8" height="46" rx="2" fill="#737373"/>
+    <rect x="418" y="178" width="8" height="26" rx="2" fill="#3F3F46"/>
+  </g>
+
+  <!-- Isometric Acoustic Speaker Pillars (Left & Right) -->
+  <g stroke="#3F3F46" stroke-width="1.2">
+    <rect x="116" y="174" width="38" height="84" rx="4" fill="#141414"/>
+    <circle cx="135" cy="198" r="11" fill="#0B0B0B" stroke="#737373"/>
+    <circle cx="135" cy="230" r="14" fill="#0B0B0B" stroke="#737373"/>
+    <circle cx="135" cy="230" r="4" fill="#262626"/>
+
+    <rect x="486" y="174" width="38" height="84" rx="4" fill="#141414"/>
+    <circle cx="505" cy="198" r="11" fill="#0B0B0B" stroke="#737373"/>
+    <circle cx="505" cy="230" r="14" fill="#0B0B0B" stroke="#737373"/>
+    <circle cx="505" cy="230" r="4" fill="#262626"/>
+  </g>
+
+  <!-- Subtle telemetry footer -->
+  <text x="40" y="396" fill="#52525B" font-family="monospace" font-size="9">BPM SYNC: ACTIVE</text>
+  <text x="600" y="396" text-anchor="end" fill="#52525B" font-family="monospace" font-size="9">DATASTORE // PERSISTENCE</text>
+</svg>
